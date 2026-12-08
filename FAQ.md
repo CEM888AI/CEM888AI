@@ -35,7 +35,7 @@ Updates are designed to be **update-safe**: your local persona files, user instr
 **macOS Apple Silicon** is our verified primary platform (currently ad-hoc signed, not Apple-notarized). **macOS Intel**, **Windows x64** (currently unsigned — SmartScreen prompt expected), and **Linux x86_64 AppImage** are published as **early access**. See [COMPATIBILITY.md](COMPATIBILITY.md).
 
 ### Can I run 100% local models?
-Single-agent CLI/engine workflows support Ollama, LM Studio, vLLM, and llama.cpp provided the model is configured with **at least a 64K context window**. Multi-agent Project Rooms, Hybrid teams, and Cross-Model Critic running on local models are not yet end-to-end verified.
+Yes. CEM888 supports local inference through configured Ollama, LM Studio, vLLM, and llama.cpp endpoints with **at least a 64K context window**. Our integrated local model has also demonstrated project participation and hybrid workflows alongside cloud intelligence. Choose models based on your hardware and workload; evaluate specific model compatibility with features such as Cross-Model Critic.
 
 ### Does CEM888 automatically fail over when one provider hits a quota limit?
 **No automatic unattended failover.** CEM888 tracks subscription window usage where exposed by the host and displays a recovery card when a limit is hit so you can **deliberately** switch models or hand off a project seat while keeping your local state intact.
