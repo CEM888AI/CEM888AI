@@ -55,6 +55,12 @@ Switch between connected AI lanes while agents render interactive HTML/SVG previ
 
 ---
 
+## Corrective execution: from detected to verified
+
+CEM888's supported Resolve workflow addresses unfinished tool calls in four stages: **Detected → Returned → Executed → Verified**. Inspect the outstanding call, return it to the agent, execute the missing work and check the resulting evidence. Evidence checks require the active verifier and supported host. See the [product workbench](https://cem888.ai/) and [handoff and verification checklist](../examples/handoff-verification-checklist.md).
+
+---
+
 ## 3. Priority Observable Test Scenarios (Live Guided Demos & Self-Tests)
 
 Want to see CEM888 tested against your specific failure modes? Request a live founder-led demonstration or run these scenarios yourself using [docs/evaluation.md](../docs/evaluation.md):
