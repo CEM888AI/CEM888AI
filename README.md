@@ -49,7 +49,7 @@ Verified against **Desktop App `v0.1.211`** and **Engine `v1.0.117`** (December 
 
 | Capability | What It Does Today | Current Status |
 | --- | --- | --- |
-| **Connect existing subscriptions, APIs & local models** | Work with Claude Code, OpenAI Codex, Antigravity (Gemini), Grok, Mistral Vibe, direct BYOK APIs (OpenAI, Anthropic, Gemini, OpenRouter, DeepSeek, xAI, Mistral, Groq, custom OpenAI-compatible endpoints), and local models (Ollama, LM Studio, vLLM, llama.cpp). Does not alter standalone CLI configs unless you opt in. | **Shipped / Partial** *(local models via CLI/config, 64K+ context; local participation in Projects, Hybrid teams and Critic not yet end-to-end verified)* |
+| **Connect existing subscriptions, APIs & local models** | Work with Claude Code, OpenAI Codex, Antigravity (Gemini), Grok, Mistral Vibe, direct BYOK APIs (OpenAI, Anthropic, Gemini, OpenRouter, DeepSeek, xAI, Mistral, Groq, custom OpenAI-compatible endpoints), and local models (Ollama, LM Studio, vLLM, llama.cpp). Does not alter standalone CLI configs unless you opt in. | **Shipped / Partial** *(local models via CLI/config, 64K+ context; integrated local-model project and hybrid participation demonstrated)* |
 | **Cross-session & cross-model continuity** | Persists working state, checkpoints, and standing rules on disk and reloads them into new sessions and project handoffs so you do not re-explain your context. | **Shipped / Partial** *(structured state handoff; hookless hosts excluded from auto-injection)* |
 | **Multi-agent Projects & Team Board** | Define a project in plain English, assign models to distinct roles, coordinate via structured Team Board handoffs, and review deliverables in one Project Room. | **Shipped** *(runs while desktop app is open; independent per-machine install)* |
 | **Autonomous Cross-Model Critic** | Route completed project deliverables — or any single chat reply — to a second AI model to benchmark, critique, and drive structured rework against acceptance criteria. | **Shipped** *(autonomous rework in Projects; on-demand in Chat)* |
@@ -91,7 +91,7 @@ See [demos/README.md](demos/README.md) for full walkthroughs, screenshots, and r
 - **Direct APIs (BYOK):** OpenAI, Anthropic, Google Gemini, OpenRouter, DeepSeek, xAI, Mistral, Groq, and OpenAI-compatible endpoints.
 - **Local Models:** Ollama, LM Studio, vLLM, and llama.cpp *(CLI-configured; 64K+ context required)*.
 
-Single-agent local inference is supported via configured local runtimes. Local-model participation in Project Rooms, Hybrid teams and Cross-Model Critic is not yet end-to-end verified. See **[COMPATIBILITY.md](COMPATIBILITY.md)** for the full platform, provider and deployment matrix.
+**Local and cloud intelligence, working together.** Local inference and local-model participation in Projects and hybrid workflows have been demonstrated with our integrated local model. Choose the model that fits the assignment and your hardware. See **[COMPATIBILITY.md](COMPATIBILITY.md)** for configuration requirements and feature-specific compatibility.
 
 ---
 
