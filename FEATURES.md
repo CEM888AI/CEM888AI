@@ -16,7 +16,7 @@ This document maps CEM888's customer-facing capabilities against **Desktop App `
 | **Connect existing AI subscriptions & CLI hosts** | **Shipped** | Connect Claude Code, OpenAI Codex, Antigravity (Gemini), Grok, and Mistral Vibe alongside CEM888's built-in engine in one workspace. | Provider terms govern automated/tool use of your subscriptions. Mistral Vibe runs without runtime hooks. |
 | **Zero-interference external tool isolation** | **Shipped** | CEM888 runs per-launch inside Workspace and does not modify your standalone CLI configurations unless you explicitly opt in. | Opt-in integration includes backup/uninstall support. |
 | **Direct API keys (BYOK)** | **Shipped** | Use OpenAI, Anthropic, Google Gemini, OpenRouter, DeepSeek, xAI, Mistral, Groq, 100+ catalog providers, or custom OpenAI-compatible endpoints with zero token markup. | API keys are stored locally in restricted-permission profile config files (not OS Keychain). |
-| **Local model runtimes** | **Partial** | Connect Ollama, LM Studio, vLLM, or llama.cpp endpoints via CLI/config. | Requires a minimum **64K context window**; local-model participation inside multi-agent Projects and Cross-Model Critic is not yet end-to-end verified. |
+| **Local model runtimes** | **Supported** | Connect Ollama, LM Studio, vLLM, or llama.cpp endpoints via CLI/config. Run local agents on customer hardware; integrated local-model participation in Projects and hybrid workflows has been demonstrated. | Requires a minimum **64K context window**. Model performance and compatibility with individual features, including Cross-Model Critic, depend on the selected configuration. |
 
 ---
 
