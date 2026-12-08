@@ -16,6 +16,12 @@ These workflows and starter templates are designed to help you evaluate and run 
 
 ---
 
+**[Agent handoff and verification checklist](handoff-verification-checklist.md)** — reusable brief and acceptance checklist for continuing interrupted work with another supported agent.
+
+Have a useful workflow of your own? See [community contribution guidance](../CONTRIBUTING.md).
+
+---
+
 ## 2. Business Workflow Evaluation Patterns
 
 ### A. Software Engineering: Multi-Model Implementation + Cross-Model Critic
