@@ -49,7 +49,7 @@ Supported through the built-in CEM888 engine with direct billing from your provi
 | **vLLM** | **Supported (CLI / Engine config)** | OpenAI-compatible local endpoint; 64K+ context required. |
 | **llama.cpp** | **Supported (CLI / Engine config)** | OpenAI-compatible local server; 64K+ context required. |
 
-> **Honest boundary on local models:** Single-agent local CLI/engine workflows are supported when hardware meets the 64K context floor. Multi-agent **Project Rooms, Hybrid teams, and Cross-Model Critic** running on local models are **not yet end-to-end verified** — do not assume production parity with frontier cloud models without testing your specific model first.
+> **Local and hybrid workflows:** Local CLI/engine execution is supported when hardware meets the 64K context floor. Local-model participation in **Project Rooms and hybrid workflows** has been demonstrated with our integrated local model. Configure the model to suit your hardware and workload; compatibility with individual features such as Cross-Model Critic should be evaluated for the selected model.
 
 ---
 
