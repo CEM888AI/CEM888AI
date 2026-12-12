@@ -116,6 +116,8 @@ See [demos/README.md](demos/README.md) for full walkthroughs, screenshots, and r
 
 ## Plans & Getting Started
 
+CEM888 is proprietary, paid-only commercial software for all personal and business use. A 14-day evaluation permits temporary use before payment is required. Continued use after the evaluation or paid license expiration requires an active paid license. There is no unpaid edition, perpetual fallback entitlement, or automatic conversion to open-source licensing.
+
 You pay your CEM888 license directly plus your existing model providers directly — **no per-token markup**.
 
 | Plan | Published Pricing | Includes |
