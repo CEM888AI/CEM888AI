@@ -1,5 +1,7 @@
 # Installation & First-10-Minutes Onboarding
 
+> CEM888 is proprietary, paid-only commercial software for all personal and business use. A 14-day evaluation permits temporary use before payment is required. Continued use after the evaluation or paid license expiration requires an active paid license. There is no unpaid edition, perpetual fallback entitlement, or automatic conversion to open-source licensing.
+
 This guide walks you through installing **CEM888 Workspace** and running your first verified continuity and governance check in under 10 minutes.
 
 ---
