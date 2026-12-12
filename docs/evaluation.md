@@ -1,5 +1,7 @@
 # Evaluate CEM888 on Your Own Work
 
+> CEM888 is proprietary, paid-only commercial software for all personal and business use. A 14-day evaluation permits temporary use before payment is required. Continued use after the evaluation or paid license expiration requires an active paid license. There is no unpaid edition, perpetual fallback entitlement, or automatic conversion to open-source licensing.
+
 Historical benchmark leaderboards rarely tell you whether an AI workspace will survive your actual projects, provider limits, and governance rules. This protocol lets an individual operator or business team test CEM888 objectively on real work.
 
 ---
