@@ -51,7 +51,7 @@ Yes. CEM888 supports local inference through configured Ollama, LM Studio, vLLM,
 ## Licensing, Pricing & Partners
 
 ### Is CEM888 open source?
-**No.** CEM888 is **proprietary, paid commercial software** owned and operated by CEM Unlimited LLC. Use of CEM888 software requires a valid paid commercial license (see [LICENSE](LICENSE)).
+**No.** CEM888 is **proprietary, paid commercial software** owned and operated by CEM Unlimited LLC. CEM888 is proprietary, paid-only commercial software for all personal and business use. A 14-day evaluation permits temporary use before payment is required. Continued use after the evaluation or paid license expiration requires an active paid license. There is no unpaid edition, perpetual fallback entitlement, or automatic conversion to open-source licensing. See [LICENSE](LICENSE).
 
 ### What does CEM888 cost?
 - **Individual:** `$29 / month` (1 commercial seat)
