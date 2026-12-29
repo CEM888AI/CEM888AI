@@ -185,3 +185,10 @@ CEM888.AI is independently built and funded by founder Chandler Morone through *
 - **Support & commercial inquiries:** [creator@cem888.ai](mailto:creator@cem888.ai)
 
 *© 2026 CEM Unlimited LLC. All rights reserved. CEM888 and CEM888.AI are trademarks of CEM Unlimited LLC. All third-party product names and trademarks belong to their respective owners. This documentation repository does not grant software, source, or redistribution rights.*
+
+
+## Licensing
+
+CEM888 is proprietary paid commercial software. A valid paid license is required for all continued personal and business use. A 14-day evaluation trial is temporary access to the paid product, not a free edition or free tier. No unpaid edition exists.
+
+Legal and licensing: legal@cem888.ai · Commercial and enterprise: creator@cem888.ai
