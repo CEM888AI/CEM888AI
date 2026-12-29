@@ -1,35 +1,29 @@
-CEM888.AI — Proprietary Commercial Software & Documentation Notice
+CEM888.AI — Proprietary Paid Commercial License
 
-Copyright (c) 2026 CEM Unlimited LLC. All rights reserved.
+Copyright © 2026 CEM Unlimited LLC. All rights reserved.
 
-CEM888 (including the CEM888 Workspace desktop application, agent runtime,
-command-line tools, installers, updates, and related materials) is proprietary,
-paid commercial software owned by CEM Unlimited LLC (operating as CEM888.AI).
+CEM888 and all CEM888 software, source code, binaries, installers, updates,
+documentation, and related materials in this repository are proprietary
+commercial products owned by CEM Unlimited LLC.
 
-CEM888 is NOT open source.
+A valid paid CEM888 license is required for all continued personal or business
+use. A 14-day evaluation trial, when offered, is temporary access to the paid
+product, not a free edition or free tier. When the evaluation ends, continued
+use requires an active paid license. There is no unpaid edition, free tier,
+perpetual fallback entitlement, or automatic conversion to another license.
 
-1. Proprietary Software Rights Reserved
-CEM888 is proprietary, paid-only commercial software for all personal and business use. A 14-day evaluation permits temporary use before payment is required. Continued use after the evaluation or paid license expiration requires an active paid license. There is no unpaid edition, perpetual fallback entitlement, or automatic conversion to open-source licensing.
-Any separate commercial agreement must be expressly authorized by CEM Unlimited LLC. No software,
-source code, binary, redistribution, hosting, resale, white-label, or OEM
-rights are granted by this repository.
+No rights to copy, modify, distribute, sublicense, host, resell, white-label,
+create derivative works, or commercially exploit CEM888 are granted except
+where CEM Unlimited LLC expressly authorizes those rights in a separate
+written agreement. Payment grants only the limited use rights stated in the
+applicable EULA, subscription, order form, or written commercial agreement;
+it does not transfer ownership.
 
-2. Scope of This Repository
-This public repository contains product documentation, release notes,
-evaluation guides, screenshots, and starter workflow examples for informational
-and customer evaluation purposes only. Except where an individual example file
-expressly permits adaptation for your own use with CEM888, all rights in this
-repository and its contents are reserved by CEM Unlimited LLC.
+Third-party components remain subject to their own applicable licenses. Those
+component licenses do not relicense CEM888 itself.
 
-3. Trademarks
-"CEM888", "CEM888.AI", and associated marks are trademarks of CEM Unlimited LLC.
-All third-party product names, logos, and trademarks referenced in compatibility
-documentation belong to their respective owners.
+Legal and licensing: legal@cem888.ai
+Commercial and enterprise: creator@cem888.ai
+https://cem888.ai/
 
-4. Governing Law
-This notice is governed by the laws of the State of Florida, United States.
-
-5. Licensing & Commercial Inquiries
-- Legal & licensing: legal@cem888.ai
-- Commercial & enterprise inquiries: creator@cem888.ai
-- Website: https://cem888.ai/
+© 2026 CEM Unlimited LLC. All rights reserved.
